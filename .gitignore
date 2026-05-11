@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset folders are large and should not be committed to the public repo.
+train/
+val/
+test/
+dataset/
+
+# Local experiment outputs and model checkpoints.
+outputs*/
+*.pth
+*.pt
+
+# Submission archives generated locally.
+*.zip

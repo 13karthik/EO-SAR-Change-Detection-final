@@ -1,0 +1,65 @@
+GalaxEye Technical Assignment — Time and Resource Log
+======================================================
+
+INSTRUCTIONS: Fill in the values marked with [FILL IN] before submission.
+Everything else has been estimated or inferred from the project state.
+
+------------------------------------------------------
+TOTAL TIME SPENT (approximate)
+------------------------------------------------------
+Data exploration and analysis:      [FILL IN] hours
+Literature reading:                 [FILL IN] hours
+Implementation (code):              [FILL IN] hours
+Training and hyperparameter tuning: [FILL IN] hours
+Evaluation and error analysis:      [FILL IN] hours
+Report writing:                     [FILL IN] hours
+-----------------------------------------------
+TOTAL:                              [FILL IN] hours
+
+------------------------------------------------------
+MACHINE USED FOR TRAINING
+------------------------------------------------------
+Environment:       Local machine / Cloud [FILL IN — delete one]
+Operating system:  [FILL IN — e.g., Windows 11 / Ubuntu 22.04]
+CPU:               [FILL IN — e.g., Intel Core i7-12700H]
+RAM:               [FILL IN — e.g., 16 GB]
+GPU model:         [FILL IN — e.g., NVIDIA RTX 3060 / None (CPU only)]
+GPU VRAM:          [FILL IN — e.g., 6 GB / N/A]
+Number of GPUs:    [FILL IN — e.g., 1 / 0]
+
+If cloud: provider and instance type:  [FILL IN — e.g., Google Colab T4 / AWS p3.2xlarge]
+
+------------------------------------------------------
+TRAINING TIME
+------------------------------------------------------
+Model trained:                   ResNet34 U-Net (baseline, BCE+Dice loss)
+Dataset size (train):            2,781 samples
+Image size:                      256 × 256
+Batch size:                      8
+Max epochs configured:           30
+Early stopping patience:         5 epochs
+
+Approximate time per epoch:      [FILL IN — e.g., ~4 min on GPU / ~25 min on CPU]
+Total wall-clock training time:  [FILL IN — e.g., ~2 hours for 30 epochs on GPU]
+
+Final checkpoint:                outputs/best_model.pth (100.2 MB)
+Best validation IoU:             0.1029 (change class)
+
+------------------------------------------------------
+ADDITIONAL MODELS TRAINED
+------------------------------------------------------
+ResNet34 U-Net (Focal+Dice loss):    outputs_focal/best_model.pth (100.2 MB)
+Siamese U-Net (separate encoders):   outputs_siamese/best_model.pth (195.5 MB)
+
+------------------------------------------------------
+CONSTRAINTS AND DECISIONS
+------------------------------------------------------
+- Only the provided train/val/test data was used. No external remote sensing datasets.
+- The default config sets pretrained: false to guarantee reproducibility without
+  requiring an internet connection or external ImageNet weight download.
+  The code fully supports pretrained: true (ImageNet weights) if enabled.
+- Loss function and model selection choices (IoU-based early stopping) prioritise
+  the minority change class because changed pixels are <2% of all pixels.
+- Training was performed with seed=42 for full reproducibility.
+- Augmentation was limited to flips and rotations applied identically to both
+  images and the mask, to preserve spatial co-registration.
