@@ -10,6 +10,10 @@ dataset/
 
 # Local experiment outputs and model checkpoints.
 outputs*/
+!outputs_focal/
+!outputs_focal/**
+!outputs_siamese/
+!outputs_siamese/**
 *.pth
 *.pt
 

@@ -83,6 +83,9 @@ Implemented in `dataset.py`; applied consistently across all splits and all metr
 
 After remapping, the dataset is highly imbalanced — IoU and F1 are the meaningful metrics, not accuracy.
 
+
+
+
 | Split | Samples | Change Pixel Ratio | Suggested Positive Weight |
 |---|---:|---:|---:|
 | Train | 2,781 | 1.57% | 62.7 |
