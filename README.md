@@ -189,13 +189,19 @@ All hyperparameters are defined in `config.yaml`:
 
 ## Model Weights
 
-**Download the trained checkpoint:**
+The trained checkpoint is included in the final submission ZIP as:
 
-> **[Download best_model.pth — Google Drive / HuggingFace](PUBLIC_MODEL_WEIGHTS_LINK_HERE)**
->
-> *(Upload `outputs/best_model.pth` to Google Drive or HuggingFace Hub and replace the link above before final submission.)*
+```text
+best_model.pth
+```
 
-Local path: `outputs/best_model.pth`
+Local project path:
+
+```text
+outputs/best_model.pth
+```
+
+The checkpoint is not committed to GitHub because it is approximately 100 MB and is excluded by `.gitignore` to avoid repository size and hosting limits.
 
 ---
 

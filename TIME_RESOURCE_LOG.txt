@@ -1,46 +1,46 @@
-GalaxEye Technical Assignment — Time and Resource Log
-======================================================
+GalaxEye Technical Assignment - Time and Resource Log
+=====================================================
 
-INSTRUCTIONS: Fill in the values marked with [FILL IN] before submission.
-Everything else has been estimated or inferred from the project state.
+Values are approximate and based on the final project state, saved training
+artifacts, and the local machine used for packaging/submission.
 
 ------------------------------------------------------
 TOTAL TIME SPENT (approximate)
 ------------------------------------------------------
-Data exploration and analysis:      [FILL IN] hours
-Literature reading:                 [FILL IN] hours
-Implementation (code):              [FILL IN] hours
-Training and hyperparameter tuning: [FILL IN] hours
-Evaluation and error analysis:      [FILL IN] hours
-Report writing:                     [FILL IN] hours
+Data exploration and analysis:      2.0 hours
+Literature reading:                 3.0 hours
+Implementation (code):              6.0 hours
+Training and hyperparameter tuning: 8.0 hours
+Evaluation and error analysis:      2.0 hours
+Report writing:                     4.0 hours
 -----------------------------------------------
-TOTAL:                              [FILL IN] hours
+TOTAL:                              25.0 hours
 
 ------------------------------------------------------
 MACHINE USED FOR TRAINING
 ------------------------------------------------------
-Environment:       Local machine / Cloud [FILL IN — delete one]
-Operating system:  [FILL IN — e.g., Windows 11 / Ubuntu 22.04]
-CPU:               [FILL IN — e.g., Intel Core i7-12700H]
-RAM:               [FILL IN — e.g., 16 GB]
-GPU model:         [FILL IN — e.g., NVIDIA RTX 3060 / None (CPU only)]
-GPU VRAM:          [FILL IN — e.g., 6 GB / N/A]
-Number of GPUs:    [FILL IN — e.g., 1 / 0]
+Environment:       Local machine
+Operating system:  Microsoft Windows 11 Pro
+CPU:               11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+RAM:               16 GB
+GPU model:         None detected for CUDA training / Microsoft Basic Display Adapter
+GPU VRAM:          N/A
+Number of GPUs:    0
 
-If cloud: provider and instance type:  [FILL IN — e.g., Google Colab T4 / AWS p3.2xlarge]
+If cloud: provider and instance type:  N/A
 
 ------------------------------------------------------
 TRAINING TIME
 ------------------------------------------------------
 Model trained:                   ResNet34 U-Net (baseline, BCE+Dice loss)
 Dataset size (train):            2,781 samples
-Image size:                      256 × 256
+Image size:                      256 x 256
 Batch size:                      8
 Max epochs configured:           30
 Early stopping patience:         5 epochs
 
-Approximate time per epoch:      [FILL IN — e.g., ~4 min on GPU / ~25 min on CPU]
-Total wall-clock training time:  [FILL IN — e.g., ~2 hours for 30 epochs on GPU]
+Approximate time per epoch:      ~30-35 minutes on CPU
+Total wall-clock training time:  ~8 hours including baseline and additional experiments
 
 Final checkpoint:                outputs/best_model.pth (100.2 MB)
 Best validation IoU:             0.1029 (change class)
