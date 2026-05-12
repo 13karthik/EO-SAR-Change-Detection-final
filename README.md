@@ -209,6 +209,14 @@ The checkpoint is not committed to GitHub because it is approximately 100 MB and
 
 Metrics computed for the change class (label = 1):
 
+**Reported Metrics — IoU, Precision, and Recall on the provided test split:**
+
+| Metric | Value |
+|---|---:|
+| IoU | 0.0212 |
+| Precision | 0.0219 |
+| Recall | 0.4014 |
+
 | Model | Split | Threshold | IoU | Precision | Recall | F1 |
 |---|---|---:|---:|---:|---:|---:|
 | ResNet34 U-Net (BCE+Dice) | Val | 0.95 | 0.1029 | 0.4910 | 0.1152 | 0.1866 |
